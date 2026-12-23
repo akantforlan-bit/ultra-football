@@ -131,7 +131,7 @@ class DiscoverPage extends StatelessWidget {
                 const Icon(Icons.graphic_eq_rounded, color: lime),
               ]),
               const SizedBox(height: 17),
-              Text(tx('فوتبال را فقط دنبال نکن؛\\nبخوانش.', 'DON’T JUST FOLLOW\\nTHE GAME. READ IT.'), style: const TextStyle(fontSize: 27, height: 1.18, fontWeight: FontWeight.w900)),
+              Text(tx('فوتبال را فقط دنبال نکن؛ بخوانش.', 'DON’T JUST FOLLOW\\nTHE GAME. READ IT.'), style: const TextStyle(fontSize: 27, height: 1.18, fontWeight: FontWeight.w900)),
               const SizedBox(height: 9),
               Text(tx('نتایج، روایت مسابقه و جزئیات عملکرد؛ همه در یک قاب.', 'Scores, match stories and performance detail — in one place.'), style: const TextStyle(color: Color(0xFFB7C2CE), fontSize: 12, height: 1.5)),
               const SizedBox(height: 18),
